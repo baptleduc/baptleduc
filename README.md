@@ -15,7 +15,7 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 - **[Xen Project](https://xenproject.org/)**
   - Reviewer for Xen on RISC-V
   - Planner of the RISC-V port
-  - [My patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3A%22Baptiste+Le+Duc%22+AND+s%3APATCH)
+  - [My patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3ABaptiste+Le+Duc)
 - **[Ariel-OS](https://github.com/ariel-os/ariel-os)**
 - **[RIOT-OS](https://github.com/RIOT-OS/RIOT)**
 
