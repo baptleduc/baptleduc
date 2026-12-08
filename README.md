@@ -4,6 +4,8 @@ src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32
 > Hypervisor & Kernel Engineer at [Vates](https://vates.tech)
 > porting [Xen](https://xenproject.org/) to RISC-V
 
+Most of my day-to-day work lives on **[GitLab](https://gitlab.com/baptleduc)**, check it out too.
+
 What happens below the OS? That question never left me. As a Junior Hypervisor & Kernel Engineer, I’m currently porting RISC-V to Xen and exploring low-level software layers to understand (at least try) what makes modern computing possible.
 
 To me, this is where Europe’s technological sovereignty begins: with software we can understand from the ground up, audit, and trust.
@@ -38,6 +40,9 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 <div>
 <a href="mailto:dawdler-conch-same@duck.com">
   <img src="https://img.shields.io/badge/Email-333333?style=for-the-badge&logo=minutemailer&logoColor=white" />
+</a>
+<a href="https://gitlab.com/baptleduc">
+  <img src="https://img.shields.io/badge/GitLab-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white" />
 </a>
 <a href="https://linkedin.com/in/baptiste-le-duc">
   <img src="https://img.shields.io/badge/LinkedIn-0077B5?style=for-the-badge&logo=linkedin&logoColor=white" />
