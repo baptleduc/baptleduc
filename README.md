@@ -13,13 +13,11 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 ## Open Source Contributor
 
 - **[Xen Project](https://xenproject.org/)**
+  - Reviewer for Xen on RISC-V
+  - Planner of the RISC-V port
+  - [My patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3A%22Baptiste+Le+Duc%22+AND+s%3APATCH)
 - **[Ariel-OS](https://github.com/ariel-os/ariel-os)**
 - **[RIOT-OS](https://github.com/RIOT-OS/RIOT)**
-
-## Xen Patches
-
-My upstream patches to the Xen hypervisor are reviewed on the xen-devel mailing list:
-**[my patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3A%22Baptiste+Le+Duc%22+AND+s%3APATCH)**
 
 ## Languages & Technologies
 
