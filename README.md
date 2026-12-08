@@ -6,7 +6,7 @@ src="https://github.com/blackcater/blackcater/raw/main/images/Hi.gif" height="32
 
 Most of my day-to-day work lives on **[GitLab](https://gitlab.com/baptleduc)**, check it out too.
 
-What happens below the OS? That question never left me. As a Junior Hypervisor & Kernel Engineer, I’m currently porting RISC-V to Xen and exploring low-level software layers to understand (at least try) what makes modern computing possible.
+What happens below the OS? That question never left me. As a Junior Hypervisor & Kernel Engineer, I’m currently porting Xen to RISC-V and exploring low-level software layers to understand (at least try) what makes modern computing possible.
 
 To me, this is where Europe’s technological sovereignty begins: with software we can understand from the ground up, audit, and trust.
 
@@ -15,6 +15,11 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 - **[Xen Project](https://xenproject.org/)**
 - **[Ariel-OS](https://github.com/ariel-os/ariel-os)**
 - **[RIOT-OS](https://github.com/RIOT-OS/RIOT)**
+
+## Xen Patches
+
+My upstream patches to the Xen hypervisor are reviewed on the xen-devel mailing list:
+**[my patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3A%22Baptiste+Le+Duc%22+AND+s%3APATCH)**
 
 ## Languages & Technologies
 
