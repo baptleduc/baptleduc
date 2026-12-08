@@ -12,10 +12,9 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 
 ## Open Source Contributor
 
-- **[Xen Project](https://xenproject.org/)**
-  - Reviewer for Xen on RISC-V
-  - Planner of the RISC-V port
-  - [My patches on lore.kernel.org](https://lore.kernel.org/xen-devel/?q=f%3ABaptiste+Le+Duc)
+- **[Xen Project](https://xenproject.org/)**: hypervisor, RISC-V port
+  - **Reviewer** for Xen on RISC-V and **planner** of the RISC-V port
+  - My patches and reviews: [xen-devel on lore](https://lore.kernel.org/xen-devel/?q=f%3ABaptiste+Le+Duc)
 - **[Ariel-OS](https://github.com/ariel-os/ariel-os)**
 - **[RIOT-OS](https://github.com/RIOT-OS/RIOT)**
 
@@ -33,11 +32,6 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 - **CI/CD Tools**: ![GitLab CI](https://img.shields.io/badge/GitLab_CI-FC6D26?style=for-the-badge&logo=gitlab&logoColor=white)
 ![GitHub Actions](https://img.shields.io/badge/GitHub_Actions-2088FF?style=for-the-badge&logo=github-actions&logoColor=white)
 ![Docker](https://img.shields.io/badge/Docker-2496ED?style=for-the-badge&logo=docker&logoColor=white)
-
-## Interests
-
-- **Entrepreneurship**: I am passionate about **startups** and the **medtech industry**, constantly exploring how technology can drive innovation in healthcare.
-- **Music**: I play bass in **REVESTY**, a **rock/grunge band**. You can check out our music her : [our linktree](https://linktr.ee/revesty). 
 
 ## Let's connect
 <div>
