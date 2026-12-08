@@ -12,7 +12,7 @@ To me, this is where Europe’s technological sovereignty begins: with software 
 
 ## Open Source Contributor
 
-- **[Xen Project](https://xenproject.org/)**: hypervisor, RISC-V port
+- **[Xen Project](https://xenproject.org/)**: type-1 hypervisor
   - **Reviewer** for Xen on RISC-V and **planner** of the RISC-V port
   - My patches and reviews: [xen-devel on lore](https://lore.kernel.org/xen-devel/?q=f%3ABaptiste+Le+Duc)
 - **[Ariel-OS](https://github.com/ariel-os/ariel-os)**
